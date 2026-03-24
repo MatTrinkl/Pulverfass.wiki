@@ -43,10 +43,15 @@ Die Zugreihenfolge der Spieler wird durch einmaliges, gleichzeitiges Würfeln be
 
 Anzahl der Einheiten beim Start:
 Anzahl Spieler – Anzahl Truppen pro Spieler
+
 3 – 35
+
 4 – 30
+
 5 – 25
+
 6 – 20
+
 
 
 **Spielablauf**
