@@ -62,7 +62,7 @@ Ein Spielzug besteht aus 4 Phasen, die in dieser Reihenfolge durchgeführt werde
 3. Truppenbewegung
 4. Gebietskarte ziehen
 
-_Phase 1: Verstärkungen_
+_Phase 1: Verstärkung_
 
 Zu Beginn eines Zuges erhält der Spieler neue Einheiten:
 
