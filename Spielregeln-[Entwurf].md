@@ -125,14 +125,17 @@ Seine Karten gehen an den Angreifer, der sein letztes Gebiet erobert hat.
 
 _Phase 3: Truppenbewegung_
 
+
 Ein Spieler darf einmal pro Zug Truppen von genau einem Gebiet in ein anderes, eigenes Gebiet verschieben. 
 Es dürfen dabei beliebig viele Truppen verschoben werden, solange mindestens eine Einheit im Ursprungsgebiet bleibt. Die Gebiete müssen über eine zusammenhängende Verbindung eigener Gebiete erreichbar sein.
 
 
 _Phase 4: Gebietskarte ziehen_
 
+
 Ein Spieler zieht genau eine zufällige Karte, wenn er in dem Spielzug mindestens ein Gebiet erobert hat.
 Auch wenn mehrere Gebiete erobert wurden, zieht er trotzdem nur eine Karte.
+
 
 
 **Karten**
@@ -166,8 +169,10 @@ Gültig sind:
 Ein Joker kann als beliebige Karte eingesetzt werden, um einen Satz zu vervollständigen.  
 
 – Weitergabe der Karten nach Ausscheiden aus dem Spiel.
+
 Wenn ein Spieler vollständig besiegt wird, erhält der Angreifer alle Gebietskarten des besiegten Spielers. 
 Hat der Angreifer danach fünf oder mehr Karten, muss er sofort so viele Sätze wie möglich eintauschen, bis er wieder höchstens vier Karten hat. 
+
 
 
 **Spielende**
