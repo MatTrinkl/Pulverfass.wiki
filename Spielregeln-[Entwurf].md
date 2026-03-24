@@ -15,11 +15,13 @@ In jedem Gebiet muss zu jedem Zeitpunkt mindestens eine Einheit platziert sein.
 
 
 – Spieler
+
 3-6 Spieler können pro Spiel antreten.
 Jeder Spieler kontrolliert eine eigene Armee. Jeder Spieler durchläuft pro Spielzug 4 Phasen.
 
 
 – Einheiten
+
 Es gibt verschiedene Arten von Einheiten:
 Infanterie = 1 Einheit.
 Kavallerie = 5 Einheiten.
