@@ -1,4 +1,5 @@
 **Ziel des Spiels**
+
 Ziel des Spiels ist es, alle gegnerischen Spieler zu besiegen und sämtliche Gebiete der Spielkarte zu besitzen.
 
 
