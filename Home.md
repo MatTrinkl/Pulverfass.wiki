@@ -1,2 +1,3 @@
-# Welcome to the SE2Risiko wiki!
-## Currently work in progress
+Willkommen im Software Engineering II Wiki der Gruppe [DO] Gabumon! 
+
+Spiel: Risiko
