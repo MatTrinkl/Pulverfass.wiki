@@ -63,6 +63,7 @@ Ein Spielzug besteht aus 4 Phasen, die in dieser Reihenfolge durchgeführt werde
 4. Gebietskarte ziehen
 
 _Phase 1: Verstärkungen_
+
 Zu Beginn eines Zuges erhält der Spieler neue Einheiten:
 
 Verstärkung durch Gebiete:
@@ -87,15 +88,18 @@ _Phase 2: Angriff_
 Ein Spieler kann beliebig viele Angriffe durchführen.
 
 Voraussetzungen:
+
 Das Zielgebiet muss an das angreifende Gebiet angrenzend sein (über Grenze oder Verbindung).
 Im angreifenden Gebiet müssen mindestens zwei Einheiten stehen.￼
 
 Angriffsdurchführung:
+
 Ein Angriff kann aus mehreren Angriffsrunden bestehen und wird so lange fortgesetzt, bis der Angreifer abbricht oder eine Seite keine Einheiten mehr hat.
 Der Angreifer nutzt mindestens eine und maximal drei Einheiten. Steht nur eine Einheit zur Verfügung, ist kein Angriff möglich, weil diese Einheit im Gebiet bleiben muss. Bei zwei Einheiten im Gebiet, darf der Angreifer eine Einheit verwenden, bei drei Einheiten im Gebiet, darf er eine oder zwei Einheiten verwenden. Bei vier oder mehr Einheiten im Gebiet, darf der Angreifer eine, zwei oder drei Einheiten einsetzen.
 Der Verteidiger setzt zwei Einheiten ein, wenn er zwei oder mehr Einheiten in dem Gebiet hat. Wenn er nur noch eine Einheit hat, nutzt er eine.
 
 Würfelmechanik beim Angriff:
+
 Angreifer und Verteidiger würfeln gleichzeitig mit sechsseitigen Würfeln (Augenzahl 1-6).
 Die Würfelergebnisse werden absteigend sortiert.
 Es werden jeweils die höchsten Würfel miteinander verglichen.
@@ -108,23 +112,28 @@ Der Angreifer würfelt pro angreifender Einheit mit einem Würfel (ein Würfel b
 Der Verteidiger würfelt bei einer Einheit im verteidigenden Gebiet mit einem Würfel, bei zwei oder mehr mit zwei Würfeln.
 
 Gebiet erobern:
+
 Sobald alle verteidigenden Einheiten besiegt sind, übernimmt der Angreifer das Gebiet und muss mindestens die Einheiten, die er für den Angriff verwendet hat, ins Gebiet verschieben.
 Der Angreifer darf zusätzlich weitere Einheiten in das eroberte Gebiet verschieben, sofern diese aus dem angreifenden Gebiet stammen.
 ￼
 Spieler eliminieren:
+
 Ein Spieler ist vollständig besiegt, wenn er kein Gebiet mehr besitzt.
 Er scheidet dann aus dem Spiel aus.
 Seine Karten gehen an den Angreifer, der sein letztes Gebiet erobert hat.
 
 
 _Phase 3: Truppenbewegung_
+
 Ein Spieler darf einmal pro Zug Truppen von genau einem Gebiet in ein anderes, eigenes Gebiet verschieben. 
 Es dürfen dabei beliebig viele Truppen verschoben werden, solange mindestens eine Einheit im Ursprungsgebiet bleibt. Die Gebiete müssen über eine zusammenhängende Verbindung eigener Gebiete erreichbar sein.
 
 
 _Phase 4: Gebietskarte ziehen_
+
 Ein Spieler zieht genau eine zufällige Karte, wenn er in dem Spielzug mindestens ein Gebiet erobert hat.
 Auch wenn mehrere Gebiete erobert wurden, zieht er trotzdem nur eine Karte.
+
 
 **Karten**
 
