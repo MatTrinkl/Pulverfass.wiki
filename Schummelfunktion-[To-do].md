@@ -1,0 +1,1 @@
+1-2 Schummelfunktionen mit Gerätesensor-Einbindung
