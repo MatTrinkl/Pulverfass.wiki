@@ -39,7 +39,7 @@ Fokus:
 
 GitHub: Paul Pridnig
 
-Fokus: SCRUM-Master, Product Owner, Projektmanagement 
+Fokus: SCRUM-Master, User-Storys, Projektmanagement 
 
 
 **Matthias Trinkl**
