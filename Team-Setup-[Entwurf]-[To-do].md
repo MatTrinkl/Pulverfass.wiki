@@ -1,4 +1,4 @@
-## Teammitgleider 
+## Teammitglieder 
 
 **Jakob Gruber**
 
