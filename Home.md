@@ -1,1 +1,1 @@
-Welcome to the SE2Risiko wiki!
+Willkommen im Software Engineering II Wiki der Gruppe [DO] Gabumon! 
