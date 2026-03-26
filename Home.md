@@ -1,1 +1,1 @@
-Willkommen im Software Engineering II Wiki der Gruppe [DO] Gabumon! 
+**Willkommen im Software Engineering II Wiki der Gruppe [DO] Gabumon!**
