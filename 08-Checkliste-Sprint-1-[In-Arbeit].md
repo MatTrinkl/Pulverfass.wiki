@@ -16,7 +16,7 @@
 - [ ] Die implementierte Logik ist getestet und erfüllt die SonarCloud Quality Gates.
 - [ ] Die in Sprint 1 erledigten Tasks/Stories sind im GitHub Board ersichtlich.
 - [ ] Die für Sprint 2 geplanten Tasks/Stories sind Projektmitgliedern zugeordnet.
-- [ ] .mailmap file im Projekt-Root Verzeichnis
+- [ ] .mailmap file im Projekt-Root Verzeichnis.
 
 
 ## Agile Entwicklung / Spielregeln  
