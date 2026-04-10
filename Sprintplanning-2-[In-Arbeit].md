@@ -10,7 +10,7 @@ _Implementierung der Kern-Spielmechaniken (Angriff, Verstärkung, Bewegung) inkl
 
 
 
-## Aufgabenverteilung
+## Aufgabenverteilung für Sprint 2
 
 
 ## Storys / Tasks für Sprint 2
