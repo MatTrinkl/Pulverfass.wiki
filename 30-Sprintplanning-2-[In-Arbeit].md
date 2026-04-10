@@ -4,13 +4,38 @@
 
 ## Ziele für Sprint 2
 
-_Implementierung der Kern-Spielmechaniken (Angriff, Verstärkung, Bewegung) inkl. erster spielbarer Version._
+_Implementierung der Kern-Spielmechaniken (Angriff, Verstärkung, Bewegung) inkl. spielbarer Version._
 
 ## Personalressourcen für Sprint 2
 
-
+Alle Teammitgleider sind durchgehend anwesend (kein Urlaub) und können sich voll in das Projekt einbringen.
 
 ## Aufgabenverteilung für Sprint 2
 
+Jakob Gruber: Backend-Entwicklung
+
+Martin Lackner: User Interface
+
+Aldin Mahmutović: Frontend-Entwicklung
+
+Marco Orasch: Qualitätssicherung und Test
+
+Robin Overmann: Frontend-Entwicklung
+
+Paul Pridnig: Scrum Master, Projektkoordination und Requirements Engineering
+
+Matthias Trinkl: Technischer Experte und Backend-Entwicklung
+
 
 ## Storys / Tasks für Sprint 2
+
+
+Definition Message-Packs für Spiellogik
+Verarbeitung von Message-Packs
+Spiellogik
+
+UI/Frontend:
+Visuelles Feedback für Spiellogik
+
+
+
