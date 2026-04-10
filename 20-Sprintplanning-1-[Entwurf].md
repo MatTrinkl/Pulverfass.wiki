@@ -1,4 +1,4 @@
-## Ziele für Sprint 1  
+## Ziele  
 **Projekt Setup und Infrastruktur**
 
 _Ziel: Technische Grundlage für die Entwicklung schaffen_
@@ -45,7 +45,7 @@ _Ziel: Erste funktionale Grundlage des Spiels erstellen_
 - Grundlegende Architektur erstellen
 
 
-**Vorbereitung für Sprint 2**
+**Vorbereitung**
 
 Ziel: Gute Basis für Sprint 2 haben
 
@@ -57,11 +57,11 @@ Ziel: Gute Basis für Sprint 2 haben
 
 
 
-## Personalressourcen für Sprint 1  
+## Personalressourcen 
 Alle Teammitgleider sind durchgehend anwesend (kein Urlaub) und können sich voll in das Projekt einbringen.
 
 
-## Aufgabenverteilung für Sprint 1  
+## Aufgabenverteilung 
 Jakob Gruber: Backend-Entwicklung
 
 Martin Lackner: User Interface
