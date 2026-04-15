@@ -6,6 +6,24 @@
 
 _Implementierung der Kern-Spielmechaniken (Angriff, Verstärkung, Bewegung) inkl. spielbarer Version._
 
+- Gameplay-Logik implementieren  
+(Züge, Angriffe, Spielregeln)
+- Client–Server Integration erweitern  
+(Lobby beitreten, Spiel starten, Aktionen senden)
+- UI weiterentwickeln  
+(Spielansicht, Interaktionen, Statusanzeigen)
+- Synchronisation & State-Updates  
+(GameState korrekt zwischen Spielern teilen)
+- Testing & Stabilisierung  
+(Netzwerk, GameLogic)
+- Erste spielbare Version erreichen
+
+
+
+
+
+
+
 ## Personalressourcen für Sprint 2
 
 Alle Teammitgleider sind durchgehend anwesend (kein Urlaub) und können sich voll in das Projekt einbringen.
