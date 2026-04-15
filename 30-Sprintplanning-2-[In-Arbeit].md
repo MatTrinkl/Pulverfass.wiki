@@ -1,6 +1,6 @@
 ## Rückblick auf Sprint 1 / Ist-Stand
 
-_Alle Ziele wurden erreicht_
+_Alle vorgegebenen Ziele wurden erreicht_
 
 - Projekt-Setup: GitHub, CI-Pipeline und SonarCloud eingerichtet
 - Architektur: Grundstruktur und zentrale Komponenten definiert
