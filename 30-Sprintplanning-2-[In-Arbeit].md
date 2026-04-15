@@ -6,6 +6,7 @@ _Alle Ziele wurden erreicht_
 - Architektur: Grundstruktur und zentrale Komponenten definiert
 - Netzwerk: WebSocket-Kommunikation mit eigenem Protokoll
 - State-Management: GameState + Event-basierte Logik
+- Spielregeln fertig und Schummelfunktion geplant
 - Demo & UI: Erste Skizzen und lauffähige Demo vorbereitet
 
 
