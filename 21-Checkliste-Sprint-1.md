@@ -19,7 +19,7 @@
 - [x] .mailmap file im Projekt-Root Verzeichnis.
 
 
-## Agile Entwicklung / Spielregeln  
+## Agile Entwicklung   
 - [x] GitHub Board und Issues aktuell halten.  
 - [x] Regelmäßig Code committen und pushen.  
 - [x] Feature Branches verwenden (https://www.atlassian.com/.../feature-branch-workflow).  
