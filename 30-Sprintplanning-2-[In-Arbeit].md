@@ -1,5 +1,13 @@
 ## Rückblick auf Sprint 1 / Ist-Stand
 
+_Alle Ziele wurden erreicht_
+
+- Projekt-Setup: GitHub, CI-Pipeline und SonarCloud eingerichtet
+- Architektur: Grundstruktur und zentrale Komponenten definiert
+- Netzwerk: WebSocket-Kommunikation mit eigenem Protokoll
+- Lobby-System: Mehrere Lobbys mit EventLoop umgesetzt
+- State-Management: GameState + Event-basierte Logik
+- Demo & UI: Erste Skizzen und lauffähige Demo vorbereitet
 
 
 ## Ziele für Sprint 2
