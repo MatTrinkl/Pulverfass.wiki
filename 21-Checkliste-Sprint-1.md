@@ -26,5 +26,5 @@
 - [x] Commit Conventions verwenden (https://www.conventionalcommits.org/, https://cbea.ms/git-commit/).  
 - [x] main-Branch als protected konfigurieren.  
 - [x] Pull Requests für Merges in den main-Branch verwenden (KEIN Squash Merging, KEIN Rebase Merging).  
-- [ ] Was zum Sprint Review nicht in den main-Branch integriert ist, gibt es nicht.
+- [x] Was zum Sprint Review nicht in den main-Branch integriert ist, gibt es nicht.
 - [x] main-Branch muss jederzeit lauffähig sein und Quality Gates erfüllen.
