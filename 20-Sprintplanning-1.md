@@ -58,7 +58,7 @@ Ziel: Gute Basis für Sprint 2 haben
 
 
 ## Personalressourcen 
-Alle Teammitgleider sind durchgehend anwesend (kein Urlaub) und können sich voll in das Projekt einbringen.
+Alle Teammitgleider sind durchgehend anwesend (kein Urlaub) und können sich voll in das Projekt einbringen.  
 Matthias ist beim Review verhindert.
 
 
