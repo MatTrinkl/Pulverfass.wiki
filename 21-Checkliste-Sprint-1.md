@@ -10,12 +10,12 @@
 
 ## Erwarteter Stand nach Sprint 1  
 - [x] GitHub Projekte, CI-Pipelines, SonarCloud und Quality Gates sind angelegt.
-- [ ] Die Netzwerkkommunikation funktioniert grundlegend.
+- [x] Die Netzwerkkommunikation funktioniert grundlegend.
 - [x] Erste Sketches für das App-UI sind erstellt.
 - [x] Erste Kernkomponenten/-Activities der Spielarchitektur sind implementiert.
 - [x] Der implementierte Code ist getestet und erfüllt die SonarCloud Quality Gates.
 - [x] Die in Sprint 1 erledigten Tasks/Stories sind im GitHub Board ersichtlich.
-- [ ] Die für Sprint 2 geplanten Tasks/Stories sind Projektmitgliedern zugeordnet.
+- [x] Die für Sprint 2 geplanten Tasks/Stories sind Projektmitgliedern zugeordnet.
 - [x] .mailmap file im Projekt-Root Verzeichnis.
 
 
