@@ -29,7 +29,13 @@ _Implementierung der Kern-Spielmechaniken (Angriff, Verstärkung, Bewegung) inkl
 
 
 
+## Zeitplan
 
+23.04.2026: Sprint 2 Kickoff  
+30.04.2026: Standup  
+07.05.2026: Standup  
+14.05.2026: Standup / Feiertag  
+21.05.2026: Sprint 2 Review, Sprint 3 Kickoff  
 
 
 
