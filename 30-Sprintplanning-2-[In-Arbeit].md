@@ -5,26 +5,27 @@ _Alle vorgegebenen Ziele wurden erreicht_
 - Projekt-Setup: GitHub, CI-Pipeline und SonarCloud eingerichtet
 - Architektur: Grundstruktur und zentrale Komponenten definiert
 - Netzwerk: WebSocket-Kommunikation mit eigenem Protokoll
-- State-Management: GameState + Event-basierte Logik
-- Spielregeln fertig und Schummelfunktion geplant
-- Demo & UI: Erste Skizzen und lauffähige Demo vorbereitet
+- Demo & UI: Skizzen und lauffähige Demo vorbereitet
+
+KPIs
+- 76/76 Items erledigt  
+- 16/16 Anforderungen erfüllt  
+- Features: Lobby System, Multiplayer Kommunikation, Map,  Screens  
+- 27.936 LOC implementiert  
+- CI Pipeline aktiv  
+- Quality Gates erfüllt: Coverage > 85 %  
 
 
 ## Ziele für Sprint 2
 
 _Implementierung der Kern-Spielmechaniken (Angriff, Verstärkung, Bewegung) inkl. spielbarer Version._
 
-- Gameplay-Logik implementieren  
-(Züge, Angriffe, Spielregeln)
-- Client–Server Integration erweitern  
-(Lobby beitreten, Spiel starten, Aktionen senden)
+- Logik der Game-Phasen implementieren  
+- Erweiterung des Netzwerkprotokolls um Gameplay Message-Packages  
 - UI weiterentwickeln  
-(Spielansicht, Interaktionen, Statusanzeigen)
 - Synchronisation & State-Updates  
-(GameState korrekt zwischen Spielern teilen)
 - Testing & Stabilisierung  
-(Netzwerk, GameLogic)
-- Erste spielbare Version erreichen
+- Erste spielbare Version  
 
 
 
@@ -51,17 +52,6 @@ Robin Overmann: Frontend-Entwicklung
 Paul Pridnig: Scrum Master, Projektkoordination und Requirements Engineering
 
 Matthias Trinkl: Technischer Experte und Backend-Entwicklung
-
-
-## Storys / Tasks für Sprint 2
-
-
-Definition Message-Packs für Spiellogik
-Verarbeitung von Message-Packs
-Spiellogik
-
-UI/Frontend:
-Visuelles Feedback für Spiellogik
 
 
 
