@@ -1,4 +1,4 @@
-# Programmvorschlag Retrospektive
+# Inhaltlicher Vorschlag für die Retrospektive am 30. April.
 
 Ziel der Retrospektive ist es, den Prozess zu reflektieren und konkrete Verbesserungen für den nächsten Sprint abzuleiten.
 
