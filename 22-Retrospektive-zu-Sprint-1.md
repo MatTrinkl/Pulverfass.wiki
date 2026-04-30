@@ -1,4 +1,4 @@
-# Inhaltlicher Vorschlag für die Retrospektive am 30. April.
+# Retrospektive am 30. April
 
 Ziel der Retrospektive ist es, den Prozess zu reflektieren und konkrete Verbesserungen für den nächsten Sprint abzuleiten.
 
@@ -48,6 +48,7 @@ Frühere Abstimmung über Ziele und Vorgehensweise im Team.
 
 **Maßnahmen**  
 Work Logs weiterführen.  
-Mentales Modell des Projekts öfter abstimmen.  
+Regelmäßige Abstimmung des gemeinsamen Projektverständnisses.  
+
 
 
