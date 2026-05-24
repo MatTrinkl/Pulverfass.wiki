@@ -11,7 +11,7 @@ _Die vorgegebenen Kernziele wurden erreicht_
 **KPIs**  
 -  86 Items erledigt
 -  Fokus auf die Features: Turn-State/Gameloop,GameState Sync, Reconnect
--  + 24.004 LOC & 180 Commits
+-  +24.004 LOC & 180 Commits
 -  CI-Pipeline und Docker Workflow aktiv
 -  Quality Gates erfüllt: Coverage derzeit > 85 %
 
