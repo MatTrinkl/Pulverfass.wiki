@@ -1,6 +1,6 @@
 Logging: Weniger Files sind mehr.
-Es soll die Möglichkeit geben die Logs zu querrien.
-Wie bekommt man die Loggs wenn der Container crasht?
+Es soll die Möglichkeit geben die Logs zu queryen.
+Wie bekommt man die Logs wenn der Container crasht?
 
 
 Mailmap ist unvollständig / funktioniert nicht (Robin nicht angezeigt).
@@ -8,10 +8,10 @@ Mailmap ist unvollständig / funktioniert nicht (Robin nicht angezeigt).
 Commit Conventions müssen eingehalten werden: Präfix: Refactor, Test, Doku;
 Ggf. zusätzlich (Scope).
 
-Bonuspunkte: Wenn man etwas gemacht hat, dass Bonuspunkte geben könnte, soll man das per Mail an Manuel schicken.
+Bonuspunkte: Wenn man etwas gemacht hat, das Bonuspunkte geben könnte, soll man das per Mail an Manuel schicken.
 Blackbox-Tests geben Bonuspunkte.
 
-Abgabegespräch: Schlimmer Teil vom Code wird besprochen. Code vom Copilot kann jeden treffen.
+Abgabegespräch: Schlimmer Teil vom Code wird besprochen. Code von Copilot kann jeden "treffen".
 Ablauf wie Einzelgespräch. Was macht der Code im Kontext genau?
 Wurde es selber gemacht?
 Gespräch findet in den letzten 2 Einheiten statt.
