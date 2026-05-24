@@ -19,8 +19,11 @@ _Die vorgegebenen Kernziele wurden erreicht_
 
 ## Ziele für Sprint 3
 
-Finalisierung des Spiels  
-UI, Feinschliff, Testing  
+- Ergänzung der Spiellogik
+-  UI-Fertigstellung
+-  Vollständiger Spieldurchlauf 
+-  Testing & Stabilisierung
+-  Finale, spielbare Version
   
 _Ziele lt. LV folgen_
 
