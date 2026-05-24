@@ -3,16 +3,16 @@
 _Die vorgegebenen Kernziele wurden erreicht_
 
 -  Netzwerkkommunikation funktioniert
--  Game State Recovery bei Reconnect
+-  Game-State-Recovery bei Reconnect
 -  Health-Endpoint implementiert
 -  Backend wird automatisiert als Container gebaut und deployed
 -  Dokumentation (Netzwerkprotokoll) vorhanden
 
 **KPIs**  
 -  86 Items erledigt
--  Fokus auf die Features: Turn-State/Gameloop,GameState Sync, Reconnect
+-  Fokus auf die Features: Turn-State/Gameloop,GameState-Sync, Reconnect
 -  +24.004 LOC (netto) & 180 Commits
--  CI-Pipeline und Docker Workflow aktiv
+-  CI-Pipeline und Docker-Workflow aktiv
 -  Quality Gates erfüllt: Coverage derzeit > 85 %
 
 
@@ -34,20 +34,20 @@ _Ziele lt. LV folgen_
 21.05.2026: Sprint 3 Kickoff  
 28.05.2026: Standup mit Bekanntgabe wer welches Feature komplett implementiert hat  
 04.06.2026: Feiertag  
-11.06.2026: Sprint 3 Review???  
-18.06.2026: Abgabegespräche???  
-25.06.2026: Abgabegespräche???  
+11.06.2026: Sprint 3 Review (Voraussichtlich – Verifizierung mit LV-Folien sobald diese online sind)  
+18.06.2026: Abgabegespräche (Voraussichtlich – Verifizierung mit LV-Folien sobald diese online sind)  
+25.06.2026: Abgabegespräche (Voraussichtlich – Verifizierung mit LV-Folien sobald diese online sind)  
 02.07.2026: Projektpräsentation (17:00-20:00 Uhr)  
 
 
 
-## Personalressourcen für Sprint 2
+## Personalressourcen für Sprint 3
 
 Alle Teammitgleider sind durchgehend anwesend (kein Urlaub) und können sich voll in das Projekt einbringen.  
 
 
 
-## Aufgabenverteilung für Sprint 2
+## Aufgabenverteilung für Sprint 3
 
 Jakob Gruber: Backend-Entwicklung
 
