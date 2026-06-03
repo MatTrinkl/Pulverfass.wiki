@@ -1,7 +1,7 @@
-•⁠  ⁠InitialTroopCount: 60
-•⁠  ⁠InitialTerritoryTroopCount: 1
-•⁠  ⁠TerritoryCount: 24
-•⁠  ⁠UntilCapture Option für Angriff
+-⁠  ⁠InitialTroopCount: 60  
+-⁠  ⁠InitialTerritoryTroopCount: 1  
+-⁠  ⁠TerritoryCount: 24  
+-⁠  ⁠UntilCapture Option für Angriff  
 
 Wir brauchen einen "Spiel verlassen" Button. [Issue angelegt]
 
