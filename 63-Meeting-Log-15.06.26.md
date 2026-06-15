@@ -51,7 +51,7 @@ Lobby
 * Animation für das Ziehen einer Karte
 
 
-##Präsentation am Donnerstag
+## Präsentation am Donnerstag
 
 Hervorzuhebende Features:
 
@@ -60,3 +60,7 @@ Hervorzuhebende Features:
 * Auto-Angriff
 * Vollständig integrierte Spielphasen mit automatischem Phasenwechsel
 * Eigenentwickeltes Netzwerk-Framework
+
+**Ablauf**
+Zuerst kurze Powerpoint (Gabumon, das Spiel, KPI, Key-Features).  
+Danach gleoch Handy zu Manuel und Marcos Laptop an den Beamer für Gameplay.
